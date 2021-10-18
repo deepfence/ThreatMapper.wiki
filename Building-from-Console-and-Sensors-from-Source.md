@@ -166,9 +166,9 @@ Running `kubectl describe pod -n deepfence deepfence-agent-8lxng` reveals:
   Warning  FailedMount  30s (x8 over 3m14s)  kubelet            MountVolume.SetUp failed for volume "containerd-sock" : hostPath type check failed: /run/containerd/containerd.sock is not a socket file
 ```
 
-**Solution:** edit `deepfence-agent/values.yaml` and set `containerdSock` to be `"false"`.  Redeploy the agent using:
+**Solution:** edit `deepfence_agent_values.yaml` and set `containerdSock` to be `"false"`.  Redeploy the agent using:
 
 ```shell script
 helm delete deepfence-agent
-helm install deepfence-agent deepfence-agent
+helm install -f deepfence_agent_values.yaml deepfence-agent deepfence/deepfence-agent
 ```
