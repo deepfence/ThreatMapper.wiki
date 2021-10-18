@@ -36,6 +36,14 @@ To stop the Deepfence Management Console:
 docker-compose -f docker-compose.yml down
 ```
 
+## Installing and Running the Management Console in a Kubernetes Cluster
+
+To install and run the Management Console on a Kubernetes Cluster:
+
+1. Push the appropriate images to a suitable repository
+2. Refer to the instructions to install the [Console](https://github.com/deepfence/ThreatMapper/tree/master/deployment-scripts/helm-charts/deepfence-console), noting the steps to create and edit the ```values``` file so that it references your repository and images.  Install the Console
+2. Repeat with the instructions to install the [Router](https://github.com/deepfence/ThreatMapper/tree/master/deployment-scripts/helm-charts/deepfence-router), noting the steps to create and edit the ```values``` file so that it references your repository and images.  Install the Router
+
 ## Pushing the Deepfence Sensor Agent
 
 The build process creates both the containers for the Management Console and the containers (`deepfence_agent_ce` and `deepfence_discovery_ce`) for the Deepfence Sensor agent.  The agent should be installed on the production systems you wish to monitor.
