@@ -1,4 +1,9 @@
-# ThreatMapper Management Console
+The ThreatMapper product consists of a Management Console, and multiple Sensor Agents that are deployed within your production platform(s).
+
+The Management Console is managed over TLS (port 443), used for administrative traffic and for sensor traffic.  You should firewall or secure access to this port so that only authorised admin users and remote production platforms are able to connect.
+
+
+## ThreatMapper Management Console
 
 The Management Console may be installed on a single Docker host or in a dedicated Kubernetes cluster:
 
@@ -17,9 +22,8 @@ Docker-compose binary | *[Version 1.29.2](https://github.com/docker/compose/rele
 
 Larger deployments, managing 250 or more production nodes, will require additional CPU and RAM resources.  For enterprise-scale deployments, managing 1000+ production nodes, the ThreatMapper Console should be deployed on a Kubernetes cluster of 3 or more nodes.
 
-You should secure (firewall) the sensor port / admin port (443) so that only authorized hosts can connect.
 
-# ThreatMapper Sensor Agents
+## ThreatMapper Sensor Agents
 
 Sensor Agents can be deployed directly to Kubernetes or Fargate, or can be deployed on a Docker environment.  If you wish to monitor a virtual machine or bare-metal production server, you should install a docker runtime within the host operating system:
 
