@@ -1,4 +1,18 @@
-# Deepfence ThreatMapper Wiki
+# Deepfence ThreatMapper
+
+## Introduction to ThreatMapper
+
+## Installing ThreatMapper
+
+## Using ThreatMapper
+
+## Developers Guide
+
+## Tips and TroubleShooting
+
+
+* [Vulnerability Scanning Using Tags](Vulnerability-Scanning-Using-Tags)
+
 
 ## Deepfence Management Console
 
@@ -24,5 +38,3 @@
 * [Jenkins Integration](https://github.com/deepfence/ThreatMapper/wiki/Jenkins-Integration)
 
 ## Other notes
-
-* [Vulnerability Scanning Using Tags](https://github.com/deepfence/ThreatMapper/wiki/Vulnerability-Scanning-Using-Tags)
