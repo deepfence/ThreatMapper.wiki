@@ -8,17 +8,16 @@
 
 * [Installation Requirements (Prerequisites)](Installation-Requirements)
 * [Installing the Management Console](Installing-the-Management-Console)
-   * [Initial Configuration for the Management Console](Console-Initial-Configuration)
+   * [Initial Configuration of the Management Console](Console-Initial-Configuration)
 * [Installing Sensor Agents](Installing-the-Sensor-Agents)
-   * [Installing Sensors in Amazon ECS](Sensors-Amazon-ECS)
-   * [Installing Sensors in AWS Fargate](Sensors-Amazon-Fargate)
+   * [Amazon ECS](Sensors-Amazon-ECS)
+   * [AWS Fargate](Sensors-Amazon-Fargate)
       * [Agent Deployment on ECS](Amazon-ECS-Deployment-Deepfence-Agent)
-   * [Installing Sensors in Google Kubernetes Engine](Sensors-Google-Kubernetes-Engine)
-   * [Installing Sensors in Azure Kubernetes Service](Sensors-Azure-Kubernetes-Service)
-   * [Installing Sensors in On-Premise Kubernetes Cluster](Sensors-Kubernetes-(Self-managed-or-on-premise))
-   * [Installing Sensors using Kubernetes Helm Charts](Sensors-Kubernetes-Helm-Chart)
-   * [Installing Sensors on Bare-Metal or Virtual Machines](Sensors-Bare-OS)
-
+   * [Google Kubernetes Engine](Sensors-Google-Kubernetes-Engine)
+   * [Azure Kubernetes Service](Sensors-Azure-Kubernetes-Service)
+   * [On-Premise Kubernetes Cluster](Sensors-Kubernetes-(Self-managed-or-on-premise))
+   * [Kubernetes Helm Charts](Sensors-Kubernetes-Helm-Chart)
+   * [Bare-Metal or Virtual Machines](Sensors-Bare-OS)
 
 ## Using ThreatMapper
 
