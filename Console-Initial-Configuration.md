@@ -2,7 +2,7 @@ Once you have installed the ThreatMapper Management Console, you need to registe
 
 ## Initial Configuration
 
-1. Open the Console in a browser (https://x.x.x.x):
+1. Open the Console in a browser (https://A.B.C.D):
     
     ![Initial Login](https://github.com/deepfence/ThreatMapper/blob/master/images/df-reg-1.png)
 
@@ -15,3 +15,33 @@ Once you have installed the ThreatMapper Management Console, you need to registe
 3. Obtain the Deepfence API key from the console. Go to `Settings` -> `User Management` and make note of the API key; you will need it when deploying the Deepfence sensors. 
 
 Once the Console has started, it will begin to acquire the Threat Intel feed data; this can take several minutes, or up to an hour.  You can check the status on the Console, at `Settings` -> `Diagnosis`; look for the **System Status** report.
+
+## Configuring Access to the Management Console
+
+By default, the ThreatMapper Management Console is accessed by IP address (https://A.B.C.D/) and uses a self-signed certificate.
+
+You can configure the URL used to access the Management Console, and you can provide your own TLS certificate
+
+### Configuring the URL
+
+TODO 
+
+### Using your own TLS certificates - Docker
+
+On the console machine, place the certificate and private key in `/etc/deepfence/certs` folder. Deepfence looks for the file with `.key` and `.crt` extensions on the specified location on the host:
+
+```shell script 
+  # Provide the SSL key and cert, for example, using OpenSSL to create a self-signed pair
+  sudo openssl req -x509 -newkey rsa:4096 \
+      -keyout /etc/deepfence/certs/sslkey.key -out /etc/deepfence/certs/sslcert.crt \
+      -days 365 -nodes
+
+  # restart the management console to use the new TLS certificate
+  docker-compose -f docker-compose.yml down
+  docker-compose -f docker-compose.yml up -d
+```
+
+### Using your own TLS certificates - Kubernetes
+
+TODO
+
