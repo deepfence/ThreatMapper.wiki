@@ -8,9 +8,7 @@
 
 * [Installation Requirements](Installation-Requirements)
 * [Installing the Management Console from Deepfence Images](Installing-the-Management-Console)
-   * [Initial Configuration for the Management Console](TODO)
-   * [Additional Management Console installation notes](Management-Console-Additional-Installation-notes)
-   * [Configuring the URL and TLS keys for the Management Console](TODO)
+* [Initial Configuration for the Management Console](Console-Initial-Configuration)
 * [Installing Sensor Agents from Deepfence Images](TODO)
    * [Amazon ECS Deployment](https://github.com/deepfence/ThreatMapper/wiki/Amazon-ECS-Deployment)
       * [Agent Deployment on ECS](https://github.com/deepfence/ThreatMapper/wiki/Amazon-ECS-Deployment-Deepfence-Agent)
