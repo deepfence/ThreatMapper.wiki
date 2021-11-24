@@ -22,9 +22,9 @@ Now proceed to the [Initial Configuration](Console-Initial-Configuration).
 
 Delete the Deepfence Management Console as follows:
 
-```shell script
+    ```shell script
     docker-compose -f docker-compose.yml down
-```
+    ```
 
 ## Install the Deepfence Management Console - Kubernetes Cluster
 
