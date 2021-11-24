@@ -1,8 +1,8 @@
-Once you have installed the ThreatMapper Management Console, you need to register an admin user and obtain the API key needed by the ThreatMapper sensors.
+Once you have installed the ThreatMapper Management Console, you need to register an admin user and obtain the API key needed by the ThreatMapper sensors.  You can also configure the URL for the Management Console, and provide your own TLS certificates.
 
 ## Initial Configuration
 
-1. Open the Console in a browser (https://A.B.C.D):
+1. Open the Console in a browser (https://A.B.C.D/):
     
     ![Initial Login](https://github.com/deepfence/ThreatMapper/blob/master/images/df-reg-1.png)
 
