@@ -6,26 +6,31 @@
 
 ## Installing ThreatMapper
 
-* [Installation Requirements](Installation-Requirements)
-* [Installing the Management Console from Deepfence Images](Installing-the-Management-Console)
-* [Initial Configuration for the Management Console](Console-Initial-Configuration)
-* [Installing Sensor Agents from Deepfence Images](TODO)
-   * [Amazon ECS Deployment](https://github.com/deepfence/ThreatMapper/wiki/Amazon-ECS-Deployment)
-      * [Agent Deployment on ECS](https://github.com/deepfence/ThreatMapper/wiki/Amazon-ECS-Deployment-Deepfence-Agent)
-   * [Google Kubernetes Engine Deployment](https://github.com/deepfence/ThreatMapper/wiki/Google-Kubernetes-Engine-Deployment)
-   * [Azure Kubernetes Service Deployment](https://github.com/deepfence/ThreatMapper/wiki/Azure-Kubernetes-Service-Deployment)
-   * [On Premise Kubernetes Cluster](https://github.com/deepfence/ThreatMapper/wiki/Kubernetes-(Self-managed-or-on-premise))
-   * [Kubernetes Helm Chart](https://github.com/deepfence/ThreatMapper/wiki/Kubernetes-Helm-Chart)
+* [Installation Requirements (Prerequisites)](Installation-Requirements)
+* [Installing the Management Console](Installing-the-Management-Console)
+   * [Initial Configuration for the Management Console](Console-Initial-Configuration)
+* [Installing Sensor Agents](Installing-the-Sensor-Agents)
+   * [Installing Sensors in Amazon ECS](Sensors-Amazon-ECS)
+   * [Installing Sensors in AWS Fargate](Sensors-Amazon-Fargate)
+      * [Agent Deployment on ECS](Amazon-ECS-Deployment-Deepfence-Agent)
+   * [Installing Sensors in Google Kubernetes Engine](Sensors-Google-Kubernetes-Engine)
+   * [Installing Sensors in Azure Kubernetes Service](Sensors-Azure-Kubernetes-Service)
+   * [Installing Sensors in On-Premise Kubernetes Cluster](Sensors-Kubernetes-(Self-managed-or-on-premise))
+   * [Installing Sensors using Kubernetes Helm Charts](Sensors-Kubernetes-Helm-Chart)
+   * [Installing Sensors on Bare-Metal or Virtual Machines](Sensors-Bare-OS)
 
 
 ## Using ThreatMapper
 
-* [Your First Vulnerability Scan](TODO)
-* [Slack Notifications](Slack-Integration)
-* [Sumo Logic Notifications](Sumo-Logic-Integration) 
-* [PagerDuty Notifications](PagerDuty-Integration)
-* [CircleCI Integration](CircleCI-Integration)
-* [Jenkins Integration](Jenkins-Integration)
+* [Your First Vulnerability Scan](Scan-Production)
+* [Configuring Notifications](Configuring-Notifications)
+   * [Slack Notifications](Slack-Integration)
+   * [Sumo Logic Notifications](Sumo-Logic-Integration) 
+   * [PagerDuty Notifications](PagerDuty-Integration)
+* [Scanning Registries](Scan-Registries)
+* [Scanning in the CI Pipeline](Scan-CI)
+   * [CircleCI Integration](CircleCI-Integration)
+   * [Jenkins Integration](Jenkins-Integration)
 
 ## Developers Guide
 
