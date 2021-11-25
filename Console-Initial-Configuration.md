@@ -1,4 +1,4 @@
-Once you have installed the ThreatMapper Management Console, you need to register an admin user and obtain the API key needed by the ThreatMapper sensors.  You can also configure the URL for the Management Console, and provide your own TLS certificates.
+Once you have installed the Management Console, you need to register an admin user and obtain the API key needed by the ThreatMapper sensors.  You can also configure the URL for the Management Console, and provide your own TLS certificates.
 
 ## Initial Configuration
 
@@ -18,7 +18,7 @@ Once the Console has started, it will begin to acquire the Threat Intel feed dat
 
 ## Configuring Access to the Management Console
 
-By default, the ThreatMapper Management Console is accessed by IP address (https://A.B.C.D/) and uses a self-signed certificate.
+By default, the Management Console is accessed by IP address (https://A.B.C.D/) and uses a self-signed certificate.
 
 You can configure the URL used to access the Management Console, and you can provide your own TLS certificate
 
