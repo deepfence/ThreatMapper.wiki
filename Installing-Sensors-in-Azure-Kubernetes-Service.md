@@ -1,4 +1,4 @@
-In AKS, the deepfence agents are deployed as a daemonset in the cluster.
+In AKS, the ThreatMapper agents are deployed as a daemonset in the cluster.
 
 ## Deepfence Console
 
