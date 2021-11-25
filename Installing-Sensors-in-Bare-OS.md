@@ -8,7 +8,7 @@ The ThreatMapper management console is installed separately, following the [inst
 
 Install a docker runtime on the host operating system. Refer to the [Prerequisites for the Sensor Agents](Installation-Requirements) for minimum supported platforms.
 
-Run the following command to start the Sensor Agent on the host
+Run the following command to start the Sensor Agent on the host:
 
 ```
 docker run -dit --cpus=".2" --name=deepfence-agent --restart on-failure --pid=host --net=host \
