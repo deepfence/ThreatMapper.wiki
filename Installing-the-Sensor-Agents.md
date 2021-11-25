@@ -10,11 +10,11 @@ Before you install the Sensors, obtain the Management Console URL and API key as
 
 The following production platforms are supported by ThreatMapper sensors:
 
-   * [Amazon ECS](Installing-Sensors-in-Amazon-ECS): sensor agents are deployed as a daemon service using a task definition
-   * [AWS Fargate](Installing-Sensors-in-Amazon-Fargate): 
-   * [Google Kubernetes Engine](Installing-Sensors-in-Google-Kubernetes-Engine)
-   * [Azure Kubernetes Service](Installing-Sensors-in-Azure-Kubernetes-Service)
-   * [On-Premise Kubernetes Cluster](Installing-Sensors-in-Kubernetes-(Self-managed-or-on-premise))
-   * [Kubernetes Helm Charts](Installing-Sensors-in-Kubernetes-Helm-Chart)
-   * [Bare-Metal or Virtual Machines](Installing-Sensors-in-Bare-OS)
-
+* [Installing Sensor Agents](Installing-the-Sensor-Agents)
+   * [Amazon ECS](Installing-Sensors-in-Amazon-ECS): ThreatMapper sensors are deployed as a daemon service using a task definition.
+   * [AWS Fargate](Installing-Sensors-in-Amazon-Fargate): ThreatMapper sensors are deployed as a sidecar container, using a task definition.
+   * [Google Kubernetes Engine](Installing-Sensors-in-Google-Kubernetes-Engine): ThreatMapper sensors are deployed as a daemonset in the GKE cluster.
+   * [Azure Kubernetes Service](Installing-Sensors-in-Azure-Kubernetes-Service): ThreatMapper sensors are deployed as a daemonset in the AKS cluster.
+   * [Kubernetes](Installing-Sensors-in-Kubernetes): ThreatMapper sensors are deployed as a daemonset in the Kubernetes cluster, using a helm chart.
+   * [Docker](Installing-Sensors-in-Docker): ThreatMapper sensors are deployed as a lightweight container.
+   * [Bare-Metal or Virtual Machines](Installing-Sensors-in-Bare-OS): ThreatMapper sensors are deployed within a lightweight Docker runtime.
