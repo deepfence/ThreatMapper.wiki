@@ -1,4 +1,4 @@
-In GKE, the deepfence agents are deployed as a daemonset in the cluster.
+In GKE, the ThreatMapper agents are deployed as a daemonset in the cluster.
 
 ## Deepfence Console
 
