@@ -18,13 +18,13 @@ Your 'Shift Left' initiatives enable you to deliver secure applications to produ
 
 ## ThreatMapper Architecture
 
-Deepfence ThreatMapper consists of two parts - the Deepfence Management Console, and a series of Deepfence Sensors.  The console calculates the topology of your applications, interrogates manifests to find vulnerabilities, and displays a 'Threat Map' for your applications.  The sensors are be deployed within your production platforms, and they forward manifests and telemetry securely to your dedicated console.   
+Deepfence ThreatMapper consists of two parts - the ThreatMapper Management Console, and a series of ThreatMapper Sensors.  The console calculates the topology of your applications, interrogates manifests to find vulnerabilities, and displays a 'Threat Map' for your applications.  The sensors are be deployed within your production platforms, and they forward manifests and telemetry securely to your dedicated console.   
 
 ![Deepfence Architecture](images/threatmapper-architecture.png)
 
-### The Deepfence Management Console
+### The ThreatMapper Management Console
 
-The Deepfence Management Console ("Console") is a standalone application, implemented as a fleet of containers.  It should be deployed on either a single docker host, or (for larger deployments) a dedicated Kubernetes cluster.  The console is self-contained, and exposes an HTTPS interface for administration and API automation.
+The ThreatMapper Management Console ("Console") is a standalone application, implemented as a fleet of containers.  It should be deployed on either a single docker host, or (for larger deployments) a dedicated Kubernetes cluster.  The console is self-contained, and exposes an HTTPS interface for administration and API automation.
 
 The console allows you to:
 
@@ -35,12 +35,11 @@ The console allows you to:
 * Scan container registries for vulnerabilities, to review workloads before they are deployed.
 * Scan image builds during the CI/CD pipeline, supporting CircleCI, Jenkins, and GitLab.
 * Configure integrations with external notification, SIEM and ticketing systems, including Slack, PagerDuty, Jira, Splunk, ELK, Sumo Logic, and Amazon S3.
+ThreatMapper supports multiple production deployments simultaneously, so that you can visualize and scan workloads across a large production estate.
 
-Deepfence ThreatMapper supports multiple production deployments simultaneously, so that you can visualize and scan workloads across a large production estate.
+### ThreatMapper Sensors
 
-### Deepfence Sensors
-
-Deepfence Sensors are deployed on your production platforms.  They communicate securely with your Deepfence Management Console, taking instructions to retrieve manifests, and forwarding telemetry data.
+ThreatMapper Sensors are deployed on your production platforms.  They communicate securely with your ThreatMapper Management Console, taking instructions to retrieve manifests, and forwarding telemetry data.
 
 The sensors support the following production platforms:
 
