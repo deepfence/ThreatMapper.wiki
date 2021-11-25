@@ -1,10 +1,10 @@
 In GKE, the ThreatMapper agents are deployed as a daemonset in the cluster.
 
-## Deepfence Console
+## ThreatMapper Console
 
-The Deepfence management console is installed separately outside of the GKE cluster as per the standard instructions.
+The ThreatMapper management console is installed separately, outside of the GKE cluster, following the [installation instructions](Installing-the-Management-Console).
 
-## Deepfence Agents
+## ThreatMapper Agents
 
 1. Connect to your GKE cluster using gcloud shell.
 
@@ -26,12 +26,12 @@ The Deepfence management console is installed separately outside of the GKE clus
    # helm v2
    helm install deepfence/deepfence-agent \
        --name=deepfence-agent \
-       --set managementConsoleIp=x.x.x.x \
+       --set managementConsoleUrl=x.x.x.x \
        --set deepfenceKey=C8TtyEtNB0gBo1wGhpeAZICNSAaGWw71BSdS2kLELY0
 
    # helm v3
    helm install deepfence-agent deepfence/deepfence-agent \
-       --set managementConsoleIp=x.x.x.x \
+       --set managementConsoleUrl=x.x.x.x \
        --set deepfenceKey=C8TtyEtNB0gBo1wGhpeAZICNSAaGWw71BSdS2kLELY0
    ```
 
