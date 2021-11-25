@@ -1,10 +1,10 @@
 In AKS, the ThreatMapper agents are deployed as a daemonset in the cluster.
 
-## Deepfence Console
+## ThreatMapper Console
 
-The Deepfence management console is installed separately outside of the AKS cluster as per the standard instructions.
+The ThreatMapper management console is installed separately, outside of the AKS cluster, following the [installation instructions](Installing-the-Management-Console).
 
-## Deepfence Agents
+## ThreatMapper Agents
 
 1. Connect to your AKS cluster.
 
