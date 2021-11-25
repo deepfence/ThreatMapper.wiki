@@ -10,11 +10,10 @@
 * [Installing the Management Console](Installing-the-Management-Console)
    * [Initial Configuration of the Management Console](Console-Initial-Configuration)
 * [Installing Sensor Agents](Installing-the-Sensor-Agents)
-   * [Installing Sensor Amazon ECS](Installing-Sensors-in-Amazon-ECS)
+   * [Amazon ECS](Installing-Sensors-in-Amazon-ECS)
    * [AWS Fargate](Installing-Sensors-in-Amazon-Fargate)
    * [Google Kubernetes Engine](Installing-Sensors-in-Google-Kubernetes-Engine)
    * [Azure Kubernetes Service](Installing-Sensors-in-Azure-Kubernetes-Service)
-   * [On-Premise Kubernetes Cluster](Installing-Sensors-in-Kubernetes-(Self-managed-or-on-premise))
    * [Kubernetes Helm Charts](Installing-Sensors-in-Kubernetes-Helm-Chart)
    * [Bare-Metal or Virtual Machines](Installing-Sensors-in-Bare-OS)
 
