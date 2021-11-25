@@ -1,4 +1,8 @@
-** These instructions are draft, untested, and need technical review **
+***
+
+**These instructions are draft, untested, and need technical review**
+
+***
 
 
 On Amazon Fargate, the ThreatMapper sensor agents are deployed as a sidecar container, using a task definition. 
@@ -16,26 +20,26 @@ Grant IAM permissions for ECS task execution role to access this secret as outli
 
 2. Configure the task definition:
 
-  * Name - provide an appropriate name
-  * Task Role - select an IAM role that contains the ```AmazonECSTaskExecutionRolePolicy```
-  * Task Execution Role - select the IAM role that ontains the policy that references the correct AWS secrets to access the private repositories.  This can be the same IAM role as specified in the Task Role if the role contains the AmazonECSTaskExecutionRolePolicy and the policies referencing the AWS secrets.
-  * CPU and Memory - 0.5 vCPU, 1.0 Gb is appropriate
-  * Define the sidecar containers - 
-     * Name - deepfence-agent
-     * Image - ```docker.io/deepfenceio/deepfence_agent:FargateScratch```
-     * Select the checkbox for "Private registry authentication" and provide the Secrets Manager ARN or name
-     * Unselect the checkbox for "Essential" - the sidecar container is transient and exits once the sensor is installed
-  * Define your application containers
-  * Entry Point -
-     * Define the entry point shell script that invokes the Deepfence sensor: /deepfence/usr/local/bin/deepfence-entry-point-scratch.sh
-     * Set the command to the entry point as specified by the application container: /entry-point.sh
-  * Set the environment variables that configure the Deepfence sensor:
-     * ```DF_BACKEND_IP```: IP address of management console
-     * ```DF_FIM_ON```: 
-     * ```DF_SERVERLESS```:
-  * Mount the volume from the Deepfence sidecar container by specifying the sidecar container name: deepfence-agent
+   * Name - provide an appropriate name
+   * Task Role - select an IAM role that contains the ```AmazonECSTaskExecutionRolePolicy```
+   * Task Execution Role - select the IAM role that ontains the policy that references the correct AWS secrets to access the private repositories.  This can be the same IAM role as specified in the Task Role if the role contains the AmazonECSTaskExecutionRolePolicy and the policies referencing the AWS secrets.
+   * CPU and Memory - 0.5 vCPU, 1.0 Gb is appropriate
+   * Define the sidecar containers - 
+      * Name - deepfence-agent
+      * Image - ```docker.io/deepfenceio/deepfence_agent:FargateScratch```
+      * Select the checkbox for "Private registry authentication" and provide the Secrets Manager ARN or name
+      * Unselect the checkbox for "Essential" - the sidecar container is transient and exits once the sensor is installed
+   * Define your application containers
+   * Entry Point -
+      * Define the entry point shell script that invokes the Deepfence sensor: /deepfence/usr/local/bin/deepfence-entry-point-scratch.sh
+      * Set the command to the entry point as specified by the application container: /entry-point.sh
+   * Set the environment variables that configure the Deepfence sensor:
+      * ```DF_BACKEND_IP```: IP address of management console
+      * ```DF_FIM_ON```: 
+      * ```DF_SERVERLESS```:
+   * Mount the volume from the Deepfence sidecar container by specifying the sidecar container name: deepfence-agent
 
-You can optionally add the SYS_PTRACE capability to the Linux Parameters through the JSON view as this cannot be added through the UI wizard.  Adding this capability will allow the Deepfence sensor to get memory dumps of the processes started by the default user.
+You can optionally add the ```SYS_PTRACE``` capability to the Linux Parameters through the JSON view as this cannot be added through the UI wizard.  Adding this capability will allow the Deepfence sensor to get memory dumps of the processes started by the default user.
 
 ## Deploy the Task
 
