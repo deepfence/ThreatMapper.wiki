@@ -21,5 +21,12 @@ Running `kubectl describe pod -n deepfence deepfence-agent-8lxng` reveals:
 
 ```shell script
 helm delete deepfence-agent
+
+helm show values deepfence/deepfence-agent > deepfence_agent_values.yaml
+
+# You will need to update the following values:
+#   containerdSock - set to "false"
+vim deepfence_agent_values.yaml
+
 helm install -f deepfence_agent_values.yaml deepfence-agent deepfence/deepfence-agent
 ```
