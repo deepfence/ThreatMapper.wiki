@@ -9,7 +9,7 @@ The following instructions explain how to get started with a docker-based instal
 1. Download the file [docker-compose.yml](https://github.com/deepfence/ThreatMapper/blob/master/deployment-scripts/docker-compose.yml) to the system that will host the Console
 
     ```shell script
-    wget https://github.com/deepfence/ThreatMapper/blob/master/deployment-scripts/docker-compose.yml
+    wget https://github.com/deepfence/ThreatMapper/raw/master/deployment-scripts/docker-compose.yml
     ```
 
 2. Execute the following command to install and start the Console
