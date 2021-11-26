@@ -5,8 +5,8 @@ You can integrate ThreatMapper with a variety of notification services.  Any tim
 ## Configuring Notification Services
 
 The following notification services are among those supported by ThreatMapper:   
-   * [Slack](Notifications-Slack)
-   * [Sumo Logic](Notifications-Sumo-Logic) 
-   * [PagerDuty](Notifications-PagerDuty)
+   * [Slack](Notifications-Slack): ThreatMapper raises notifications to Slack Workspaces using Slack webhooks.
+   * [Sumo Logic](Notifications-Sumo-Logic): ThreatMapper raises notifications to Sumo Logic using Sumo Logic collectors. 
+   * [PagerDuty](Notifications-PagerDuty): ThreatMapper raises notifications to PagerDuty using the PagerDuty API (v1 or v2).
 
 Check out the **Integrations** pages in the Management Console for a full list.
