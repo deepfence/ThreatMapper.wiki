@@ -1,4 +1,4 @@
-ThreatMapper raises notifications to PagerDuty using the PagerDuty API (v1 v2).
+ThreatMapper raises notifications to PagerDuty using the PagerDuty API (v1 and/or v2).
 
 ## To Configure PagerDuty Integration
 
