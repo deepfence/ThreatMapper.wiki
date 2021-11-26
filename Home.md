@@ -28,8 +28,6 @@
    * [PagerDuty](Notifications-PagerDuty)
 * [Scanning Registries](Scanning-Registries)
 * [Scanning in the CI Pipeline](Scanning-CI)
-   * [CircleCI](Scanning-CircleCI)
-   * [Jenkins](Scanning-Jenkins)
 
 ## Developers Guide
 
