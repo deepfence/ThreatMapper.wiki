@@ -20,7 +20,7 @@
 
 ## Using ThreatMapper
 
-* [Your First Vulnerability Scan](Scan-Production)
+* [Scanning Production Depoyments](Scanning-Production-Deployments)
 * [Automating Production Scans](Automating-Scan-Production)
 * [Configuring Notifications](Configuring-Notifications)
    * [Slack Notifications](Slack-Integration)
