@@ -40,5 +40,5 @@
 
 * [Vulnerability Scanning Using Tags](Vulnerability-Scanning-Using-Tags)
 * [Sensor Agent does not start](Troubleshooting-Sensor-Agent-does-not-start)
-* [Getting Support and Diagnostics](Support and Diagnostics)
+* [Getting Support and Diagnostics](Support-and-Diagnostics)
 
