@@ -21,9 +21,7 @@ cd ThreatMapper
 
 The build process will create a number of container images and store these in your local Docker repository.
 
-## Installing and Running the Management Console
-
-### Running the Deepfence Management Console on the local machine
+## Running the Deepfence Management Console on the local machine
 
 ```shell script
 cd ThreatMapper/deployment-scripts
