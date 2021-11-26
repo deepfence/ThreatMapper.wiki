@@ -1,13 +1,15 @@
-Vulnerabilities may be introduced into your production platforms at any point.  A new application or update may bring new application dependencies that introduce new vulnerabilities.  Similarly, new or updated monitoring agents, networking components or other infrastructure changes can introduce vulnerabilities.  Changes in the application topology, such as promoting a service from internal dev traffic to external Internet traffic, can change ThreatMapper's risk-of-exploit score for a vulnerability.
+## Why should you Automate Production Scans?
 
-Most significantly, new vulnerabilities can be discovered in existing components at any time.  An update that passed all vulnerability scans when it was deployed may still contain issues that are discovered weeks, months or years afterwards.
+Vulnerabilities may be introduced into your production platforms at any point.  And change to application dependencies of infrastructure may introduce new vulnerabilities.  Changes in the application topology, such as promoting a service from internal dev traffic to external Internet traffic, can change ThreatMapper's risk-of-exploit score for a vulnerability.
+
+Most significantly, new vulnerabilities can be discovered in existing components at any time.  A component that passed all vulnerability scans when it was deployed may still contain issues that are discovered weeks, months or years afterwards.
 
 ThreatMapper can scan your production platforms periodically, using the most up-to-date threat feeds at each time.  This enables ThreatMapper to catch changes in application components and topology, and to find recently-disclosed vulnerabilities in components that are already deployed.
 
 
 ## Automating ThreatMapper
 
-The results of automated scans are added to the **Vulnerability Scans** report, and can be raised through any configured (Notification)[Configuring-Notifications] method.
+The results of automated scans are added to the **Vulnerability Scans** report, and can be raised through any configured [Notification](Configuring-Notifications) method.
 
 
 ### Periodically Running Scans ("cron")
