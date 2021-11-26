@@ -2,7 +2,7 @@
 
 Build host:
  * 16 Gb RAM, 4 cores to build and run the Deepfence Management Console
- * Packages: build tools, golang, docker, docker-compose
+ * Packages: build tools, `golang`, `docker`, `docker-compose`
    * Ubuntu/Debian: `apt install build-essential golang-go docker.io docker-compose`
 
 If necessary, enable docker for the user account that will build the Deepfence containers:
