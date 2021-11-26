@@ -5,6 +5,40 @@ Resources:
  * [ThreatMapper Console - README](../blob/master/deepfence_console/README.md)
  * [ThreatMapper WeaveWorks Scope - README](../blob/master/deepfence_ui/README.md)
 
+## Containers built:
+
+```
+deepfence_agent_build_ce         
+deepfence_agent_ce               
+deepfence_api_ce                 
+deepfence_diagnosis_ce           
+deepfence_discovery_ce           
+deepfence_elastic_ce             
+deepfence_fetcher_ce             
+deepfence_init_ce                
+deepfence_postgres_ce            
+deepfence_redis_ce               
+deepfence_router_ce              
+deepfence_ui_ce                  
+deepfence_vulnerability_mapper_ce
+```
+
+## Containers deployed 
+
+```
+deepfence_api_ce
+deepfence_diagnosis_ce
+deepfence_discovery_ce
+deepfence_elastic_ce
+deepfence_fetcher_ce
+deepfence_init_ce
+deepfence_postgres_ce
+deepfence_redis_ce
+deepfence_router_ce
+deepfence_ui_ce
+deepfence_vulnerability_mapper_ce (?)
+```
+
 ## Architecture
 
 ```
