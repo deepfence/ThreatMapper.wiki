@@ -1,5 +1,7 @@
 We currently support PagerDuty Integration only through API directly (both API v1 and API v2). Follow these instructions to integrate with PagerDuty:
 
+## To Configure PagerDuty Integration
+
 1. Navigate to Configuration → Services. If you are creating a new service for your integration, click Add New Service. If you are adding your integration to an existing service, click the name of the service you want to add the integration to, go to the Integrations tab, then click New Integration as shown in the image below.
 ![DF_Pagerduty1](https://github.com/deepfence/ThreatMapper/blob/master/images/DF_Pagerduty1.png)
 
