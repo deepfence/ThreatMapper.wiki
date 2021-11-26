@@ -26,8 +26,10 @@ The first thing you may want to do is to start a Vulnerability scan of some of y
 
 The **Vulnerabilities** pane displays two reports:
 
-1. A combined report of the **Most Exploitable Vulnerabilities**
-2. A detailed log of each **Vulnerability Scan**
+1. A combined, summary report of the **Most Exploitable Vulnerabilities**
+2. A full log of each **Vulnerability Scan**
+
+### Vulnerability Scan
 
 Begin with the **Vulnerability Scan**; you'll see the results of the scan you started previously.  ThreatMapper reports on hosts, containers and other types of assets it finds on the scanned objects.
 
@@ -35,7 +37,13 @@ Begin with the **Vulnerability Scan**; you'll see the results of the scan you st
 
 It's not uncommon to see hundreds or even thousands of potential vulnerabilities across a series of hosts and workloads. Typically, the large majority of these vulnerabilities are of no practical concern; they require local access, cannot be used to raise privileges, are not in any accessible code path, etc.  The CVSS [score](https://nvd.nist.gov/vuln-metrics/cvss) and [vector](https://www.first.org/cvss/calculator/3.0) give a measure of the risk a vulnerability poses, but don't factor in the context of your application.
 
-ThreatMapper combines the CVSS and other data with the learned topology of the application, the workloads which are currently running, and the possible paths that attack traffic might take.  ThreatMapper combines this measure with the CVSS score and vector to give a single vulnerability score (from 0-10) that ranks vulnerabilities by their risk and potential severity of exploit.
+### Most Exploitable Vulnerabilities
+
+The **Most Exploitable Vulnerabilities** report combines all vulnerability scan data with the topology of the application to present a list of the most serious vulnerabilities that have the greatest potential to be exploited.
 
 **TODO: IMAGE**
+
+ThreatMapper combines the CVSS and other data with the learned topology of the application, the workloads which are currently running, and the possible paths that attack traffic might take.  ThreatMapper combines this measure with the CVSS score and vector to give a single vulnerability score (from 0-10) that ranks vulnerabilities by their risk and potential severity of exploit.
+
+The **Attack Data Path** presents a quick visualisation of the most direct way to exploit the top vulnerabilities.
 
