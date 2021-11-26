@@ -21,15 +21,15 @@
 ## Using ThreatMapper
 
 * [Scanning Production Depoyments](Scanning-Production-Deployments)
-* [Automating Production Scans](Automating-Scan-Production)
+* [Automating Production Scans](Automating-Production-Scans)
 * [Configuring Notifications](Configuring-Notifications)
-   * [Slack Notifications](Slack-Integration)
-   * [Sumo Logic Notifications](Sumo-Logic-Integration) 
-   * [PagerDuty Notifications](PagerDuty-Integration)
-* [Scanning Registries](Scan-Registries)
-* [Scanning in the CI Pipeline](Scan-CI)
-   * [CircleCI Integration](CircleCI-Integration)
-   * [Jenkins Integration](Jenkins-Integration)
+   * [Slack](Notifications-Slack)
+   * [Sumo Logic](Notifications-Sumo-Logic) 
+   * [PagerDuty](Notifications-PagerDuty)
+* [Scanning Registries](Scanning-Registries)
+* [Scanning in the CI Pipeline](Scanning-CI)
+   * [CircleCI](Scanning-CircleCI)
+   * [Jenkins](Scanning-Jenkins)
 
 ## Developers Guide
 
