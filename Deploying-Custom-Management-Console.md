@@ -37,7 +37,7 @@ You should first [build the management console](Building-Console-and-Sensors-fro
     helm show values deepfence/deepfence-console > deepfence_console_values.yaml
     ```
 
-    Edit the `deepfence_console_values.yaml` file, replacing the `image: repository:` value to point to your repository, and making any other changes as needed (for example, the Management Console URL and the API key).
+    Edit the `deepfence_console_values.yaml` file, replacing the `image: repository:` value to point to your repository, and making any other changes as needed.
 
     Install the management console:
 
