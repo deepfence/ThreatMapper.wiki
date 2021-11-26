@@ -21,6 +21,7 @@
 ## Using ThreatMapper
 
 * [Your First Vulnerability Scan](Scan-Production)
+* [Automating Production Scans](Automating-Scan-Production)
 * [Configuring Notifications](Configuring-Notifications)
    * [Slack Notifications](Slack-Integration)
    * [Sumo Logic Notifications](Sumo-Logic-Integration) 
