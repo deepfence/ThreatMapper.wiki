@@ -4,7 +4,7 @@ ThreatMapper can scan container registries, on-demand or on a regular schedule. 
 
 ## Scanning Registries
 
-Select the appropriate registry type, and ** + Add Registry **.  The credentials for each registry depends on the registry type; for example, to connect to a Docker Registry, use the following details:
+Select the appropriate registry type, and **+ Add Registry**.  The credentials for each registry depends on the registry type; for example, to connect to a Docker Registry, use the following details:
 
 **TODO: Image**
 
