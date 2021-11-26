@@ -31,14 +31,14 @@
 
 ## Developers Guide
 
-* [ThreatMapper Architecture](TODO)
-* [Building the Management Console and Sensor Agent from source](Building-from-Console-and-Sensors-from-Source)
-* [Deploying the Management Console](TODO)
-* [Deploying Sensor Agents](TODO)
+* [ThreatMapper Architecture](Development-Architecture)
+* [Building the Management Console and Sensor Agent from source](Building-Console-and-Sensors-from-Source)
+* [Deploying the Management Console](Deploying-Custom-Management-Console)
+* [Deploying Sensor Agents](Deploying-Custom-Sensor-Agents)
 
 ## Tips and TroubleShooting
 
 * [Vulnerability Scanning Using Tags](Vulnerability-Scanning-Using-Tags)
-* [Sensor Agent does not start](TODO)
-* [Getting Support](TODO)
+* [Sensor Agent does not start](Troubleshooting-Sensor-Agent-does-not-start)
+* [Getting Support and Diagnostics](Support and Diagnostics)
 
