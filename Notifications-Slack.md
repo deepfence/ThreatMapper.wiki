@@ -1,3 +1,7 @@
+ThreatMapper raises notifications to Slack Workspaces using Slack webhooks.
+
+## To Configure Slack Integration
+
 1. Navigate to https://[YourWorkspace].slack.com/apps and search for “Incoming Webhooks“ app from Slack.
 ![DF_Slack1](https://github.com/deepfence/ThreatMapper/blob/master/images/DF_Slack1.jpeg)
 
