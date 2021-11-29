@@ -6,6 +6,9 @@ You can download recent log files from the management console, and from each sen
  * Go to **Settings** > **Diagnosis**
  * Download the diagnostic logs from the management console, or from a selected sensor agent instance
 
+![Diagnosis](../raw/master/images/wiki/diagnosis-status.jpeg)
+
+
 ## Getting Support
 
 Please join the [ThreatMapper community slack channel](https://join.slack.com/t/deepfence-community/shared_invite/zt-podmzle9-5X~qYx8wMaLt9bGWwkSdgQ).
