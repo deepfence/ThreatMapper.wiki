@@ -14,9 +14,9 @@ Once you have installed the Management Console, you need to register an admin us
 
 3. Obtain the Deepfence API key from the console. Go to `Settings` -> `User Management` and make note of the API key; you will need it when deploying the Deepfence sensors. 
 
-Once the Console has started, it will begin to acquire the Threat Intel feed data; this can take several minutes, or up to an hour.  You can check the status on the Console, at `Settings` -> `Diagnosis`; look for the **System Status** report.
+   Once the Console has started, it will begin to acquire the Threat Intel feed data; this can take up to an hour. You can install sensors and browse the topology of your applications, but you will not be able to perform vulnerability scans until the threat feeds have been fully acquired. You can check the status on the Console, at `Settings` -> `Diagnosis`; look for the **System Status** report.
 
-![Diagnosis](../raw/master/images/wiki/diagnosis-status.jpeg)
+   ![Diagnosis](../raw/master/images/wiki/diagnosis-status.jpeg)
 
 
 ## Configuring Access to the Management Console (optional)
