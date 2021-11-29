@@ -8,7 +8,7 @@ You can download recent log files from the management console, and from each sen
 
 ## Getting Support
 
-Please join the [ThreatMapper community slack channel](https://join.slack.com/t/deepfence-community/shared_invite/zt-podmzle9-5X~qYx8wMaLt9bGWwkSdgQ)
+Please join the [ThreatMapper community slack channel](https://join.slack.com/t/deepfence-community/shared_invite/zt-podmzle9-5X~qYx8wMaLt9bGWwkSdgQ).
 
 ## Found a bug or security issue?
 
