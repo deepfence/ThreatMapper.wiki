@@ -37,3 +37,5 @@ helm install -f deepfence_agent_values.yaml deepfence-agent deepfence/deepfence-
 ```
 
 Allow a few seconds for the containers to pull and deploy in your Kubernetes environment.
+
+Full instructions can be found in the [Agent helm chart documentation](../tree/master/deployment-scripts/helm-charts/deepfence-agent).
