@@ -1,8 +1,8 @@
-**Introduction to ThreatMapper**
+**Introduction to ThreatMapper:**
 
 * [Introducing ThreatMapper](Introduction)
 
-**Installing ThreatMapper**
+**Installing ThreatMapper:**
 
 * [Installation Requirements](Installation-Requirements)
 * [Installing the Management Console](Installing-the-Management-Console)
@@ -16,7 +16,7 @@
    * [Docker](Installing-Sensors-in-Docker)
    * [Bare-Metal or Virtual Machines](Installing-Sensors-in-Bare-OS)
 
-**Using ThreatMapper**
+**Using ThreatMapper:**
 
 * [Scanning Production Depoyments](Scanning-Production-Deployments)
 * [Automating Production Scans](Automating-Production-Scans)
@@ -27,14 +27,14 @@
 * [Scanning Registries](Scanning-Registries)
 * [Scanning in the CI Pipeline](Scanning-CI)
 
-**Developers Guide**
+**Developers Guide:**
 
 * [ThreatMapper Architecture](Development-Architecture)
 * [Building from source](Building-Console-and-Sensors-from-Source)
 * [Deploying the Management Console](Deploying-Custom-Management-Console)
 * [Deploying Sensor Agents](Deploying-Custom-Sensor-Agents)
 
-**Tips and TroubleShooting**
+**Tips and TroubleShooting:**
 
 * [Vulnerability Scanning Using Tags](Vulnerability-Scanning-Using-Tags)
 * [Sensor Agent does not start](Troubleshooting-Sensor-Agent-does-not-start)
