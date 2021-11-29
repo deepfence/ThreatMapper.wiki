@@ -11,15 +11,9 @@ ThreatMapper can scan your production platforms periodically, using the most up-
 
 The results of automated scans are added to the **Vulnerability Scans** report, and can be raised through any configured [Notification](Configuring-Notifications) method.
 
+ThreatMapper presents a series of APIs that you can use to enumerate nodes and run scans:
 
-### Periodically Running Scans ("cron")
-
-**TODO - needs documentation** - How to add a periodic scan for a cluster etc?
-
-
-### Invoking Scans using the API
-
-The Deepfence APIs (including ThreatMapper and ThreatStryker) are documented here: [docs.deepfence.io](https://docs.deepfence.io).
+* [https://docs.deepfence.io/api.html#](https://docs.deepfence.io/api.html#)
 
 
 ### Scanning Workloads before Deployment
@@ -28,10 +22,14 @@ ThreatMapper can be invoked during the build process for a workload, commonly re
 
 ThreatMapper can scan registries, looking for vulnerabilities in containers.  Scans can be invoked manually, or can run periodically against the registry.  For more information, check out the (Scanning Registries)[Scanning Registries] documentation.
 
+### Use Case: Periodically Running Scans ("cron")
 
-### Scanning Nodes before Deployment
+A good example for API-driven automation - you can create a script that enumerates your infrastructure and workloads, and then scans on-demand.
 
-**TODO - needs documentation**: ThreatMapper can scan new nodes as they are added to the infrastructure, and can prevent these nodes from becoming active if they fail the scan:
+
+### Use Case: Scanning Nodes before Deployment
+
+You can use ThreatMapper to scan new nodes as they are added to the infrastructure, and can prevent these nodes from becoming active if they fail the scan:
  * Instance is started by elastic platform e.g. AWS 
  * Instance contains ThreatMapper agent as a component
  * When instance starts, agent self-registers with management console.  
