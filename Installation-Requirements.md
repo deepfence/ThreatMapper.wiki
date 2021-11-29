@@ -1,5 +1,7 @@
 The ThreatMapper product consists of a Management Console, and multiple Sensor Agents that are deployed within your production platform(s).
 
+![ThreatMapper Components](../raw/master/images/wiki/threatmapper-components.jpg)
+
 You should install the Management Console first. The Management console generates an API key and a URL which you will need when you install the Sensor Agents.
 
 The Management Console is managed over TLS (port 443), used for administrative traffic and for sensor traffic.  You should firewall or secure access to this port so that only authorised admin users and remote production platforms are able to connect.
