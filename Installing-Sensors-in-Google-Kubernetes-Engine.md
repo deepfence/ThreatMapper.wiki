@@ -8,7 +8,7 @@ The ThreatMapper management console is installed separately, outside of the GKE 
 
 1. Connect to your GKE cluster using gcloud shell.
 
-![DF_GKE1](https://github.com/deepfence/ThreatMapper/blob/master/images/DF_GKE1.jpeg)
+![DF_GKE1](../raw/master/images/wiki/DF_GKE1.jpeg)
 
 2. Grant permissions for the installation with following command (upto k8s v1.11):
 
@@ -37,4 +37,4 @@ The ThreatMapper management console is installed separately, outside of the GKE 
 
 4. The ```deepfence-agent-daemon``` will be visible in Workloads page alongside other workloads in the cluster
 
-![DF_GKE3](https://github.com/deepfence/ThreatMapper/blob/master/images/DF_GKE3.jpeg)
+![DF_GKE3](../raw/master/images/wiki/DF_GKE1.jpeg)
