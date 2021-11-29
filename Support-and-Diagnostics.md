@@ -14,4 +14,4 @@ Please join the [ThreatMapper community slack channel](https://join.slack.com/t/
 
 For possible security issues, please refer to the [ThreatMapper Security policy](../../blob/master/SECURITY.md).
 
-For bug reports, contributions and roadmap suggestions, please refer to the [ThreatMapper Contributing Policy](../../blob/master/CONTRIBUTING.md)
+For bug reports, contributions and roadmap suggestions, please refer to the [ThreatMapper Contributing Policy](../../blob/master/CONTRIBUTING.md).
