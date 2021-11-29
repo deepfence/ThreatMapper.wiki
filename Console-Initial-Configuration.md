@@ -16,6 +16,9 @@ Once you have installed the Management Console, you need to register an admin us
 
 Once the Console has started, it will begin to acquire the Threat Intel feed data; this can take several minutes, or up to an hour.  You can check the status on the Console, at `Settings` -> `Diagnosis`; look for the **System Status** report.
 
+![Diagnosis](../raw/master/images/wiki/diagnosis-status.jpeg)
+
+
 ## Configuring Access to the Management Console (optional)
 
 By default, the Management Console is accessed by IP address (https://A.B.C.D/) and uses a self-signed certificate.
