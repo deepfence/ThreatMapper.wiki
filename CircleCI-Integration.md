@@ -1,3 +1,0 @@
-* Example CircleCI repository can be found [here](https://github.com/deepfence/ThreatMapper/tree/master/ci-cd-integrations/circleci)
-* Example CircleCI configuration file can be found [here](https://github.com/deepfence/ThreatMapper/tree/master/ci-cd-integrations/circleci/.circleci/config.yml)
-* CircleCI environment variables needed are explained [here](https://github.com/deepfence/ThreatMapper/tree/master/ci-cd-integrations/circleci#configure-environment-variables-on-circleci)
