@@ -6,4 +6,8 @@ The ThreatMapper CI action supports several CI pipelines, including CircleCI, Gi
 
 If a build is not blocked, ThreatMapper silently allows it to proceed.
 
-For configuration details, refer to the appropriate [CI/CD Integration](https://github.com/deepfence/ThreatMapper/tree/master/ci-cd-integrations).
+For configuration details, refer to the appropriate [CI/CD Integrations](https://github.com/deepfence/ThreatMapper/tree/master/ci-cd-integrations), including:
+
+ * [CircleCI](../tree/master/ci-cd-integrations/circleci)
+ * [GitLab](../tree/master/ci-cd-integrations/gitlab)
+ * [Jenkins](../tree/master/ci-cd-integrations/jenkins)
