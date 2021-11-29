@@ -12,14 +12,14 @@ Your 'Shift Left' initiatives enable you to deliver secure applications to produ
 * **Discover Vulnerabilities:** ThreatMapper obtains manifests of dependencies from running pods and containers, serverless apps, applications, and operating system.  ThreatMapper matches these against multiple vulnerability feeds to identify vulnerable components.
 * **Rank Vulnerabilities by Risk-of-Exploit:** ThreatMapper ranks the discovered vulnerabilities using CVSS and other severity scores, exploit method and their proximity to attack surface, in order to identify which issues pose the greatest risk of exploit:
 
-![ThreatMapper Overview](../tree/master/images/wiki/threatmapper-overview.jpg)
+![ThreatMapper Overview](../blob/master/images/wiki/threatmapper-overview.jpg)
 
 
 ## ThreatMapper Architecture
 
 Deepfence ThreatMapper consists of two parts - the ThreatMapper Management Console, and a series of ThreatMapper Sensors.  The console calculates the topology of your applications, interrogates manifests to find vulnerabilities, and displays a 'Threat Map' for your applications.  The sensors are be deployed within your production platforms, and they forward manifests and telemetry securely to your dedicated console.   
 
-![ThreatMapper Components](../tree/master/images/wiki/threatmapper-components.jpg)
+![ThreatMapper Components](../blob/master/images/wiki/threatmapper-components.jpg)
 
 
 ### The ThreatMapper Management Console
