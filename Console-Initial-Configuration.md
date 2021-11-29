@@ -8,7 +8,7 @@ Once you have installed the Management Console, you need to register an admin us
 
 2. Create a new account. Once one user has been registered, additional users are added by invitation from an admin user:
 
-    ![Account Registration](../raw/master/images/wiki/threatmepper-reg-2.png)
+    ![Account Registration](../raw/master/images/wiki/threatmapper-reg-2.png)
     
     Account Registration details are private to your Management Console, and are not shared with Deepfence or other third parties.
 
