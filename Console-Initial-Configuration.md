@@ -4,11 +4,11 @@ Once you have installed the Management Console, you need to register an admin us
 
 1. Open the Console in a browser (https://A.B.C.D/):
     
-    ![Initial Login](https://github.com/deepfence/ThreatMapper/blob/master/images/df-reg-1.png)
+    ![Initial Login](../raw/master/images/wiki/df-reg-1.png)
 
 2. Create a new account. Once one user has been registered, additional users are added by invitation from an admin user:
 
-    ![Account Registration](https://github.com/deepfence/ThreatMapper/blob/master/images/df-reg-2.png)
+    ![Account Registration](../raw/master/images/wiki/df-reg-2.png)
     
     Account Registration details are private to your Management Console, and are not shared with Deepfence or other third parties.
 
@@ -24,7 +24,7 @@ You can configure the URL used to access the Management Console, and you can pro
 
 ### Configuring the URL
 
-TODO 
+Go to **Settings** > **Global Settings** and edit the **Deepfence Console URL**.
 
 ### Using your own TLS certificates - Docker
 
@@ -43,5 +43,4 @@ On the console machine, place the certificate and private key in `/etc/deepfence
 
 ### Using your own TLS certificates - Kubernetes
 
-TODO
-
+Follow the instructions to [tune the Helm chart installation](..//tree/master/deployment-scripts/helm-charts/deepfence-console#install-deepfence-console-helm-chart).
