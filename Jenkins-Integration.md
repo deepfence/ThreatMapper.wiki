@@ -1,3 +1,0 @@
-* Example Jenkins repository can be found [here](https://github.com/deepfence/ThreatMapper/tree/master/ci-cd-integrations/jenkins)
-* Jenkins environment variables needed are explained [here](https://github.com/deepfence/ThreatMapper/tree/master/ci-cd-integrations/jenkins#jenkins-example-for-deepfence-vulnerability-mapper)
-* Steps for Jenkins integration can be found [here](https://github.com/deepfence/ThreatMapper/tree/master/ci-cd-integrations/jenkins#steps)
