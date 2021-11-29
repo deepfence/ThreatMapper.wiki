@@ -49,14 +49,23 @@ You should first [build the management console](Building-Console-and-Sensors-fro
     helm install -f deepfence_console_values.yaml deepfence-console deepfence/deepfence-console
     ```
 
+    Full instructions can be found in the [Console helm chart documentation](../tree/master/deployment-scripts/helm-charts/deepfence-console).
+
 4. Optional: enable external access with the `deepfence-router` package:
 
-    Refer to the the instructions to install the [Router](https://github.com/deepfence/ThreatMapper/tree/master/deployment-scripts/helm-charts/deepfence-router), typically as follows:
+    Refer to the the instructions to install the [Router](../tree/master/deployment-scripts/helm-charts/deepfence-router), typically as follows:
    
     ```shell script
+    # Create the values file
+    helm show values deepfence/deepfence-router > deepfence_router_values.yaml
+    ```
+
+    Edit the `deepfence_router_values.yaml` file, replacing the `image: repository:` value to point to your repository, and making any other changes as needed.
+
+    ```
     # helm v2
-    helm install -f deepfence_console_values.yaml deepfence/deepfence-router --name=deepfence-router
+    helm install -f deepfence_router_values.yaml deepfence/deepfence-router --name=deepfence-router
     
     # helm v3
-    helm install -f deepfence_console_values.yaml deepfence-router deepfence/deepfence-router
+    helm install -f deepfence_router_values.yaml deepfence-router deepfence/deepfence-router
     ```
