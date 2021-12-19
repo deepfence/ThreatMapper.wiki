@@ -9,6 +9,8 @@
 * [Installation Requirements (Prerequisites)](Installation-Requirements)
 * [Installing the Management Console](Installing-the-Management-Console)
    * [Initial Configuration](Console-Initial-Configuration)
+   * [Adding Additional Users](Console-Adding-New-Users)
+
 * [Installing Sensor Agents](Installing-the-Sensor-Agents)
    * [Amazon ECS](Installing-Sensors-in-Amazon-ECS)
    * [AWS Fargate](Installing-Sensors-in-Amazon-Fargate)
