@@ -5,14 +5,20 @@ You can install the Management Console on a single Docker host or in a dedicated
 ## Install the ThreatMapper Management Console - Single Docker Host
 
 The following instructions explain how to get started with a docker-based install on a single host system:
+
+1. Prepare the host by installing the necessary docker and docker-compose packages. [Increase Virtual Memory settings](https://www.elastic.co/guide/en/elasticsearch/reference/current/vm-max-map-count.html) as required by the ElasticSearch component:
+
+    ```shell script
+    sudo sysctl -w vm.max_map_count=262144
+    ```
   
-1. Download the file [docker-compose.yml](https://github.com/deepfence/ThreatMapper/blob/master/deployment-scripts/docker-compose.yml) to the system that will host the Console
+2. Download the file [docker-compose.yml](https://github.com/deepfence/ThreatMapper/blob/master/deployment-scripts/docker-compose.yml) to the system that will host the Console
 
     ```shell script
     wget https://github.com/deepfence/ThreatMapper/raw/master/deployment-scripts/docker-compose.yml
     ```
 
-2. Execute the following command to install and start the Console
+3. Execute the following command to install and start the Console
 
     ```shell script
     docker-compose -f docker-compose.yml up --detach
