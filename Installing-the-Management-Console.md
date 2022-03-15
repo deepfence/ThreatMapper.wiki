@@ -18,19 +18,43 @@ The following instructions explain how to get started with a docker-based instal
     wget https://github.com/deepfence/ThreatMapper/raw/master/deployment-scripts/docker-compose.yml
     ```
 
-3. Execute the following command to install and start the Console
+3. Execute the following command to install and start the latest build of the Console
 
     ```shell script
-    docker-compose -f docker-compose.yml up --detach
+    docker-compose -f docker-compose.yml up -d
+    ```
+
+    Alternatively, to install a named [tagged release](https://github.com/deepfence/ThreatMapper/releases), specify the release tag as follows:
+
+    ```shell script
+    wget https://github.com/deepfence/ThreatMapper/raw/release-1.3/deployment-scripts/docker-compose.yml
+    env DF_IMG_TAG=1.3.0 docker-compose -f docker-compose.yml up -d
     ```
 
 Now proceed to the [Initial Configuration](Console-Initial-Configuration).
 
-Delete the ThreatMapper Management Console as follows:
+### Upgrade the Management Console - Single Docker Host
 
-```shell script
-docker-compose -f docker-compose.yml down
-```
+The simplest way to upgrade is to shut the console down and restart it with the upgraded containers.  The disk volumes with user configuration and scan results will persist across the upgrade process:
+
+   ```shell script
+   docker-compose -f docker-compose.yml down
+   
+   # refresh the docker-compose file
+   rm docker-compose.yml
+   wget https://github.com/deepfence/ThreatMapper/raw/release-1.3/deployment-scripts/docker-compose.yml
+   env DF_IMG_TAG=1.3.0 docker-compose -f docker-compose.yml up -d
+   ```
+
+### Remove the ThreatMapper Management Console - Single Docker Host
+
+Remove the ThreatMapper Management Console as follows:
+
+   ```shell script
+   docker-compose -f docker-compose.yml down
+   ```
+
+You can then prune the images and volumes if they are no longer required.
 
 ## Install the ThreatMapper Management Console - Kubernetes Cluster
 
@@ -39,10 +63,6 @@ The following instructions explain how to install the ThreatMapper console on a 
 1. Install OpenEBS storage ([other storage methods](https://github.com/deepfence/ThreatMapper/tree/master/deployment-scripts/helm-charts/deepfence-console#install-deepfence-console-helm-chart) are supported):
 
     ```shell script
-    # helm v2
-    helm install --name openebs --namespace openebs --repo "https://openebs.github.io/charts" openebs --set analytics.enabled=false
-    
-    # helm v3
     kubectl create ns openebs
     helm install openebs --namespace openebs --repo "https://openebs.github.io/charts" openebs --set analytics.enabled=false
     ```
@@ -65,15 +85,7 @@ The following instructions explain how to install the ThreatMapper console on a 
 
     ```shell script
     helm repo add deepfence https://deepfence-helm-charts.s3.amazonaws.com/threatmapper
-    ```
 
-    Install the console:
-
-    ```shell script
-    # helm v2
-    helm install deepfence/deepfence-console --name=deepfence-console
-    
-    # helm v3
     helm install deepfence-console deepfence/deepfence-console
     ```
 
@@ -83,6 +95,12 @@ The following instructions explain how to install the ThreatMapper console on a 
     kubectl get pods -o wide -w
     ```
 
+    Alternatively, to install a named [tagged release](https://github.com/deepfence/ThreatMapper/releases) (recommended), specify the release tag as follows:
+
+    ```shell script
+    helm install deepfence-console deepfence/deepfence-console --set image.tag=1.3.0
+    ```
+
     For advanced installation, you can edit the helm chart values as described in the [Helm Chart - detailed setup](https://github.com/deepfence/ThreatMapper/tree/master/deployment-scripts/helm-charts/deepfence-console#install-deepfence-console-helm-chart).
 
 4. Optional: enable external access with the ```deepfence-router``` package:
@@ -90,11 +108,9 @@ The following instructions explain how to install the ThreatMapper console on a 
     Deploy deepfence-router:
 
     ```shell script
-    # helm v2
-    helm install deepfence/deepfence-router --name=deepfence-router
-    
-    # helm v3
     helm install deepfence-router deepfence/deepfence-router
+    # Optionally, use a tagged release:
+    # helm install deepfence-router deepfence/deepfence-router --set image.tag=1.3.0
     ```
 
     Wait for the cloud platform to deploy an external load-balancer:
@@ -106,5 +122,16 @@ The following instructions explain how to install the ThreatMapper console on a 
     For advanced installation, you can edit the helm chart values as described in the [Helm Chart - detailed setup](https://github.com/deepfence/ThreatMapper/tree/master/deployment-scripts/helm-charts/deepfence-router#install-deepfence-router-helm-chart).
 
 Now proceed to the [Initial Configuration](Console-Initial-Configuration).
+
+### Upgrade the Management Console - Kubernetes Cluster
+
+You can perform a rolling upgrade of the Management Console to a new, tagged release:
+
+   ```shell script
+   helm upgrade deepfence-console deepfence/deepfence-console --set image.tag=1.3.0
+   helm upgrade deepfence-router deepfence/deepfence-router --set image.tag=1.3.0
+   ```
+
+### Remove the ThreatMapper Management Console - Kubernetes Cluster
 
 To remove the ThreatMapper Management Console, refer to the notes in the [Router](https://github.com/deepfence/ThreatMapper/tree/master/deployment-scripts/helm-charts/deepfence-router) and [Console](https://github.com/deepfence/ThreatMapper/tree/master/deployment-scripts/helm-charts/deepfence-console) documentation.
