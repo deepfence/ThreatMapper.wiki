@@ -1,6 +1,6 @@
 Once the ThreatMapper Management Console has been deployed and Sensor Agents have been deployed to your production platforms, the Management Console will begin to discover the workloads and infrastructure in your production platforms.
 
-The Management Console will also begin to initialize its cache of Threat Feeds - check the ```Settings``` -> ```Diagnosis``` page for the latest status.
+The Management Console will also begin to initialize its cache of Threat Feeds - check the **Admin Profile: Settings** -> **Diagnosis** page for the latest status.
 
 ![Diagnosis](../raw/master/images/wiki/diagnosis-status.jpg)
 
