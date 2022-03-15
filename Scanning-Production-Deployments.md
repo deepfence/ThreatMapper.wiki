@@ -11,7 +11,7 @@ The first thing you may want to do is to start a Vulnerability scan of some of y
 
 1. Using the Topology view, select a workload or infrastructure component to scan.  For example, you can select a Kubernetes hosts or a running container:
    * ThreatMapper excludes some resources from the Scan. It will not scan system containers, and some resources are placeholders for the elements in the topology graph
-   * Select the 'Vulnerability Scan' button for the selected object
+   * Select the 'Scan' button for the selected object
 
    ![Vulnerability Scan - select an object](../raw/master/images/wiki/vulnscan-1.jpg)
 
@@ -23,8 +23,8 @@ The first thing you may want to do is to start a Vulnerability scan of some of y
    ![Vulnerability Scan - choose what to scan](../raw/master/images/wiki/vulnscan-2.jpg)
 
 3. Start the scan:
-   * The ThreatMapper Sensor Agent will inspect the local environment, identifying objects that are scannable (such as containers and language installs).  The agent unpacks running containers to inspect each layer.
-   * The agent then calculates a manifest of installed packages for each object and forwards this to the Management Console. The Management Console then matches these manifests against the Threat Feeds it has cached.
+   * The ThreatMapper Sensor will inspect the local environment, identifying objects that are scannable (such as containers and language installs).  The agent unpacks running containers to inspect each layer.
+   * The agent then generates a runtime SBOM of installed packages for each object and forwards this to the Management Console. The Management Console then matches these SBOMs against the Threat Feeds it has cached.
 
 4. Wait for the results:
    * The scan is queued and executed.  Any vulnerability alerts are notified using the configured Notification Integrations.
@@ -55,3 +55,8 @@ ThreatMapper combines the CVSS and other data with the learned topology of the a
 
 The **Attack Data Path** presents a quick visualisation of the most direct way to exploit the top vulnerabilities.
 
+## Secrets Scans
+
+ThreatMapper (from release 1.3.0) can also perform Secret Scans on containers and production filesystems.  These scans interrogate the target filesystems, looking for possible unprotected secrets, and use a database of over 140 different token, key and password types.
+
+Note that these scans are throttled to reduce the impact on the production servers, and can take several hours to process.
