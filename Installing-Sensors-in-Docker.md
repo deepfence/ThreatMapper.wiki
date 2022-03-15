@@ -4,9 +4,9 @@ On a Docker host, the ThreatMapper agents are deployed as a lightweight containe
 
 The ThreatMapper management console is installed separately, following the [installation instructions](Installing-the-Management-Console).
 
-## ThreatMapper Agents
+## ThreatMapper Sensors
 
-Run the following command to start the Sensor Agent on the host
+Run the following command to start the sensor on the host
 
 ```
 docker run -dit --cpus=".2" --name=deepfence-agent --restart on-failure --pid=host --net=host \
@@ -17,4 +17,18 @@ docker run -dit --cpus=".2" --name=deepfence-agent --restart on-failure --pid=ho
   deepfenceio/deepfence_agent_ce:latest
 ```
 
-Optionally the sensor container can be tagged using ```USER_DEFINED_TAGS=""``` in the above command. Tags should be comma separated, for example, ```"dev,front-end"```.
+To start a named [tagged release](https://github.com/deepfence/ThreatMapper/releases) of the ThreatMapper sensor, tag the container appropriately:
+
+```
+# Install tagged release 1.3.0
+docker run -dit --cpus=".2" --name=deepfence-agent --restart on-failure --pid=host --net=host \
+  --privileged=true -v /sys/kernel/debug:/sys/kernel/debug:rw -v /var/log/fenced \
+  -v /var/run/docker.sock:/var/run/docker.sock -v /:/fenced/mnt/host/:ro \
+  -e USER_DEFINED_TAGS="" -e MGMT_CONSOLE_URL="---CONSOLE-IP---" -e MGMT_CONSOLE_PORT="443" \
+  -e DEEPFENCE_KEY="---DEEPFENCE-API-KEY---" \
+  deepfenceio/deepfence_agent_ce:1.3.0
+```
+
+To upgrade a sensor install, stop the existing sensor and start the new version.
+
+Optionally the sensor container can be further tagged using ```USER_DEFINED_TAGS=""``` in the above command. Tags should be comma separated, for example, ```"dev,front-end"```.
