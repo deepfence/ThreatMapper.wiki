@@ -2,7 +2,7 @@ Once the ThreatMapper Management Console has been deployed and Sensor Agents hav
 
 The Management Console will also begin to initialize its cache of Threat Feeds - check the ```Settings``` -> ```Diagnosis``` page for the latest status.
 
-![Diagnosis](../raw/master/images/wiki/diagnosis-status.jpeg)
+![Diagnosis](../raw/master/images/wiki/diagnosis-status.jpg)
 
 
 ## Running the First Scan
