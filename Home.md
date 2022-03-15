@@ -23,6 +23,7 @@
 ## Using ThreatMapper
 
 * [Scanning Production Depoyments](Scanning-Production-Deployments)
+* [Generating runtime Software Bills of Materials (SBOMs)](Generating-runtime-Software-Bills-of-Materials-(SBOMs))
 * [Automating Production Scans](Automating-Production-Scans)
 * [Configuring Notifications](Configuring-Notifications)
    * [Slack](Notifications-Slack)
