@@ -21,6 +21,7 @@
 
 * [Scanning Production Depoyments](Scanning-Production-Deployments)
 * [Automating Production Scans](Automating-Production-Scans)
+* [Generating runtime Software Bills of Materials (SBOMs)](Generating-runtime-Software-Bills-of-Materials-(SBOMs))
 * [Configuring Notifications](Configuring-Notifications)
    * [Slack](Notifications-Slack)
    * [Sumo Logic](Notifications-Sumo-Logic) 
