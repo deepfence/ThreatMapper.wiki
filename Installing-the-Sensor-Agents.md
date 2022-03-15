@@ -6,6 +6,8 @@ A single ThreatMapper Console can manage multiple workload types, and on-premise
 
 Before you install the Sensors, obtain the Management Console URL and API key as described in the [Initial Configuration](Console-Initial-Configuration).
 
+You should take care to install the sensor version that matches your Management Console version, as compatibility across versions is not guaranteed.
+
 ## Installing the ThreatMapper Sensors
 
 The following production platforms are supported by ThreatMapper sensors:
