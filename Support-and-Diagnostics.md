@@ -6,7 +6,7 @@ You can download recent log files from the management console, and from each sen
  * Go to **Settings** > **Diagnosis**
  * Download the diagnostic logs from the management console, or from a selected sensor agent instance
 
-   ![Diagnosis](../raw/master/images/wiki/diagnosis-status.jpeg)
+   ![Diagnosis](../raw/master/images/wiki/diagnosis-status.jpg)
 
 
 ## Getting Support
