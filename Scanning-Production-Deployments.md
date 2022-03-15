@@ -59,4 +59,8 @@ The **Attack Data Path** presents a quick visualisation of the most direct way t
 
 ThreatMapper (from release 1.3.0) can also perform Secret Scans on containers and production filesystems.  These scans interrogate the target filesystems, looking for possible unprotected secrets, and use a database of over 140 different token, key and password types.
 
-Note that these scans are throttled to reduce the impact on the production servers, and can take several hours to process.
+![Secrets Scans](../raw/master/images/wiki/secrets-1.jpg)
+
+Note that these scans are throttled to reduce the impact on the production servers, and can take several hours to process.  False positives and deliberately-included secrets are probable with the scans, so it is worth inspecting the results and 'masking' ones you are prepared to accept:
+
+![Secrets Scans](../raw/master/images/wiki/secrets-2.jpg)
