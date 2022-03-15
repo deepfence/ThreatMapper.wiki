@@ -37,4 +37,4 @@ The ThreatMapper management console is installed separately, outside of the GKE 
 
 4. The ```deepfence-agent-daemon``` will be visible in Workloads page alongside other workloads in the cluster
 
-![DF_GKE3](../raw/master/images/wiki/DF_GKE1.jpeg)
+![DF_GKE3](../raw/master/images/wiki/DF_GKE3.jpeg)
