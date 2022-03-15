@@ -11,7 +11,7 @@
    * [Initial Configuration](Console-Initial-Configuration)
    * [Adding Additional Users](Console-Adding-New-Users)
 
-* [Installing Sensor Agents](Installing-the-Sensor-Agents)
+* [Installing Sensors](Installing-the-Sensor-Agents)
    * [Kubernetes](Installing-Sensors-in-Kubernetes)
    * [Docker](Installing-Sensors-in-Docker)
    * [Amazon ECS](Installing-Sensors-in-Amazon-ECS)
