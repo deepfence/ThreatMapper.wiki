@@ -10,12 +10,15 @@ You should take care to install the sensor version that matches your Management 
 
 ## Installing the ThreatMapper Sensors
 
-The following production platforms are supported by ThreatMapper sensors:
+ThreatMapper sensors can be installed in Kubernetes or Docker platforms:
+
+ * [Kubernetes](Installing-Sensors-in-Kubernetes): ThreatMapper sensors are deployed as a daemonset in the Kubernetes cluster, using a helm chart.
+ * [Docker](Installing-Sensors-in-Docker): ThreatMapper sensors are deployed as a lightweight container.
+
+Sensors can also be installed on various production platforms that are based on either Kubernetes or Docker:
 
  * [Amazon ECS](Installing-Sensors-in-Amazon-ECS): ThreatMapper sensors are deployed as a daemon service using a task definition.
  * [AWS Fargate](Installing-Sensors-in-Amazon-Fargate): ThreatMapper sensors are deployed as a sidecar container, using a task definition.
  * [Google Kubernetes Engine](Installing-Sensors-in-Google-Kubernetes-Engine): ThreatMapper sensors are deployed as a daemonset in the GKE cluster.
  * [Azure Kubernetes Service](Installing-Sensors-in-Azure-Kubernetes-Service): ThreatMapper sensors are deployed as a daemonset in the AKS cluster.
- * [Kubernetes](Installing-Sensors-in-Kubernetes): ThreatMapper sensors are deployed as a daemonset in the Kubernetes cluster, using a helm chart.
- * [Docker](Installing-Sensors-in-Docker): ThreatMapper sensors are deployed as a lightweight container.
  * [Bare-Metal or Virtual Machines](Installing-Sensors-in-Bare-OS): ThreatMapper sensors are deployed within a lightweight Docker runtime.
