@@ -9,12 +9,12 @@
    * [Initial Configuration](Console-Initial-Configuration)
    * [Adding Additional Users](Console-Adding-New-Users)
 * [Installing Sensor Agents](Installing-the-Sensor-Agents)
+   * [Kubernetes](Installing-Sensors-in-Kubernetes)
+   * [Docker](Installing-Sensors-in-Docker)
    * [Amazon ECS](Installing-Sensors-in-Amazon-ECS)
    * [AWS Fargate](Installing-Sensors-in-Amazon-Fargate)
    * [Google Kubernetes Engine](Installing-Sensors-in-Google-Kubernetes-Engine)
    * [Azure Kubernetes Service](Installing-Sensors-in-Azure-Kubernetes-Service)
-   * [Kubernetes](Installing-Sensors-in-Kubernetes)
-   * [Docker](Installing-Sensors-in-Docker)
    * [Bare-Metal or Virtual Machines](Installing-Sensors-in-Bare-OS)
 
 **Using ThreatMapper:**
