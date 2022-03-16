@@ -32,6 +32,7 @@ helm install deepfence-agent deepfence/deepfence-agent \
 When you upgrade the Management Console, you should also upgrade the ThreatMapper sensors to the same version, as compatibility is not guaranteed:
 
 ```shell script
+helm repo update deepfence
 helm upgrade deepfence-agent deepfence/deepfence-agent \
     --set managementConsoleUrl=x.x.x.x \
     --set deepfenceKey=C8TtyEtNB0gBo1wGhpeAZICNSAaGWw71BSdS2kLELY0
