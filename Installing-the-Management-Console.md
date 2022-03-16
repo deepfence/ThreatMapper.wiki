@@ -128,6 +128,7 @@ Now proceed to the [Initial Configuration](Console-Initial-Configuration).
 You can perform a rolling upgrade of the Management Console to a new, tagged release:
 
    ```shell script
+   helm repo update deepfence
    helm upgrade deepfence-console deepfence/deepfence-console --set image.tag=1.3.0
    helm upgrade deepfence-router deepfence/deepfence-router --set image.tag=1.3.0
    ```
