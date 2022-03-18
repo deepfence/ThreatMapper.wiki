@@ -61,6 +61,6 @@ ThreatMapper (from release 1.3.0) can also perform Secret Scans on containers an
 
 ![Secrets Scans](../raw/master/images/wiki/secrets-1.jpg)
 
-Note that these scans are throttled to reduce the impact on the production servers, and can take several hours to process.  False positives and deliberately-included secrets are probable with the scans, so it is worth inspecting the results and 'masking' ones you are prepared to accept:
+False positives and deliberately-included secrets are inevitable with the scans, so it is worth inspecting the results and 'masking' ones you are prepared to accept:
 
 ![Secrets Scans](../raw/master/images/wiki/secrets-2.jpg)
