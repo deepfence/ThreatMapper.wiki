@@ -29,7 +29,7 @@ Larger deployments, managing 250 or more production nodes, will require addition
 
 ## ThreatMapper Sensor Containers
 
-Sensor containers can be deployed directly to Kubernetes or Fargate, or can be deployed on a Docker environment.  If you wish to monitor a virtual machine or bare-metal production server, you should install a docker runtime within the host operating system:
+Sensor containers can be deployed directly to Kubernetes or Fargate, or can be deployed on a Docker environment.  If you wish to monitor a Linux-based virtual machine or bare-metal production server, you should install a docker runtime within the host Linux operating system:
 
 | Feature              | Requirements (Docker)                                                      |
 |----------------------|----------------------------------------------------------------------------|
@@ -38,3 +38,5 @@ Sensor containers can be deployed directly to Kubernetes or Fargate, or can be d
 | Linux kernel version | >= 4.4                                                                     |
 | Docker binaries      | *Version 18.03 or later*                                                   |
 | Connectivity         | Access to Deepfence Management Console IP address, port 443 (configurable) |
+
+For Windows Server hosts, experimental support exists but it is not suitable for production use.
