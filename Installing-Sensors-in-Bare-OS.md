@@ -1,4 +1,4 @@
-On a bare-metal or virtual machine workload, the ThreatMapper agents are deployed within a lightweight docker runtime which should be installed on the host operating system.
+On a Linux-based bare-metal or virtual machine workload, the ThreatMapper agents are deployed within a lightweight docker runtime which should be installed on the host Linux operating system.
 
 ## ThreatMapper Console
 
@@ -6,7 +6,7 @@ The ThreatMapper management console is installed separately, following the [inst
 
 ## ThreatMapper Agents
 
-Install a docker runtime on the host operating system. Refer to the [Prerequisites for the Sensor Agents](Installation-Requirements) for minimum supported platforms.
+Install a docker runtime on the Linux host. Refer to the [Prerequisites for the Sensor Agents](Installation-Requirements) for minimum supported platforms.
 
 Run the following command to start the Sensor Agent on the host. You can find the Deepfence API key under
  Setting>User Management>API Key.
@@ -20,3 +20,5 @@ docker run -dit --cpus=".2" --name=deepfence-agent --restart on-failure --pid=ho
 ```
 
 Optionally the sensor container can be tagged using ```USER_DEFINED_TAGS=""``` in the above command. Tags should be comma separated, for example, ```"dev,front-end"```.
+
+For Windows Server hosts, experimental support exists but it is not suitable for production use.
