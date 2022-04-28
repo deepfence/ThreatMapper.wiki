@@ -1,4 +1,4 @@
-On a Docker host, the ThreatMapper agents are deployed as a lightweight container.
+On a Linux-based Docker host, the ThreatMapper agents are deployed as a lightweight container.
 
 ## ThreatMapper Console
 
@@ -32,3 +32,5 @@ docker run -dit --cpus=".2" --name=deepfence-agent --restart on-failure --pid=ho
 To upgrade a sensor install, stop the existing sensor and start the new version.
 
 Optionally the sensor container can be further tagged using ```USER_DEFINED_TAGS=""``` in the above command. Tags should be comma separated, for example, ```"dev,front-end"```.
+
+For Windows Server hosts, experimental support exists but it is not suitable for production use.
