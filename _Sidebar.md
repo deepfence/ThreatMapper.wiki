@@ -26,8 +26,12 @@
    * [Slack](Notifications-Slack)
    * [Sumo Logic](Notifications-Sumo-Logic) 
    * [PagerDuty](Notifications-PagerDuty)
+
+**Next Steps:**
+
 * [Scanning Registries](Scanning-Registries)
 * [Scanning in the CI Pipeline](Scanning-CI)
+* [Vulnerability Scanning Using Tags](Vulnerability-Scanning-Using-Tags)
 
 **Developers Guide:**
 
@@ -38,6 +42,5 @@
 
 **Tips and TroubleShooting:**
 
-* [Vulnerability Scanning Using Tags](Vulnerability-Scanning-Using-Tags)
 * [Sensor Agent does not start](Troubleshooting-Sensor-Agent-does-not-start)
 * [Getting Support and Diagnostics](Support-and-Diagnostics)
