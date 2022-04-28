@@ -21,7 +21,6 @@
 
 * [Scanning Production Depoyments](Scanning-Production-Deployments)
 * [Generating runtime Software Bills of Materials (SBOMs)](Generating-runtime-Software-Bills-of-Materials-(SBOMs))
-* [Automating Production Scans](Automating-Production-Scans)
 * [Configuring Notifications](Configuring-Notifications)
    * [Slack](Notifications-Slack)
    * [Sumo Logic](Notifications-Sumo-Logic) 
@@ -29,6 +28,7 @@
 
 **Next Steps:**
 
+* [Automating Production Scans](Automating-Production-Scans)
 * [Scanning Registries](Scanning-Registries)
 * [Scanning in the CI Pipeline](Scanning-CI)
 * [Vulnerability Scanning Using Tags](Vulnerability-Scanning-Using-Tags)
