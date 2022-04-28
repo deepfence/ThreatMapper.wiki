@@ -47,5 +47,5 @@ The sensors support the following production platforms:
 
 * **Kubernetes:** The sensors are deployed as a daemonset, similar to other kubernetes services.
 * **Docker:** The sensor is deployed as a docker container on each docker host.
-* **Bare metal and VM-based platforms:** Sensors are deployed as a Docker container on each operating system instance, using a Docker runtime. Linux instances are supported; Windows is supported through an experimental implementation.
+* **Bare metal and VM-based platforms:** Sensors are deployed as a Docker container on each Linux operating system instance, using a Docker runtime. Linux instances are supported; Windows Server is not supported, although an experimental implementation is available.
 * **AWS Fargate** The sensor is deployed as a daemon service alongside each serverless instance.
