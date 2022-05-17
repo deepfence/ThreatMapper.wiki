@@ -1,5 +1,10 @@
 Once you have installed the Management Console, you need to register an admin user and obtain the API key needed by the ThreatMapper sensors.  You can also configure the URL for the Management Console, and provide your own TLS certificates.
 
+You will need the IP address for the management console:
+
+* On a Docker host, you can find the external, routable IP address of the host using `hostname -I`.
+* On a Kubernetes host, find the external IP address of the load balancer for the `deepfence-router` service (`kubectl get --namespace default svc -w deepfence-router`).
+
 ## Initial Configuration
 
 1. Open the Console in a browser (https://A.B.C.D/):
