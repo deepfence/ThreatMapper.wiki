@@ -34,7 +34,7 @@ The ThreatMapper management console is installed separately, outside of the GKE 
    helm install deepfence-agent deepfence/deepfence-agent \
        --set managementConsoleUrl=x.x.x.x \
        --set deepfenceKey=C8TtyEtNB0gBo1wGhpeAZICNSAaGWw71BSdS2kLELY0
-       --set image.tag=1.3.0 --set image.clusterAgentImageTag=1.3.0
+       --set image.tag=1.3.1 --set image.clusterAgentImageTag=1.3.1
    ```
 
 4. The ```deepfence-agent-daemon``` will be visible in Workloads page alongside other workloads in the cluster

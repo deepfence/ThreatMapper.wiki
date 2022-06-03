@@ -24,7 +24,7 @@ helm install deepfence-agent deepfence/deepfence-agent \
 helm install deepfence-agent deepfence/deepfence-agent \
     --set managementConsoleUrl=x.x.x.x \
     --set deepfenceKey=C8TtyEtNB0gBo1wGhpeAZICNSAaGWw71BSdS2kLELY0
-    --set image.tag=1.3.0 --set image.clusterAgentImageTag=1.3.0
+    --set image.tag=1.3.1 --set image.clusterAgentImageTag=1.3.1
 ```
 
 ## Perform a rolling upgrade of the ThreatMapper Sensors
@@ -36,7 +36,7 @@ helm repo update deepfence
 helm upgrade deepfence-agent deepfence/deepfence-agent \
     --set managementConsoleUrl=x.x.x.x \
     --set deepfenceKey=C8TtyEtNB0gBo1wGhpeAZICNSAaGWw71BSdS2kLELY0
-    --set image.tag=1.3.0 --set image.clusterAgentImageTag=1.3.0
+    --set image.tag=1.3.1 --set image.clusterAgentImageTag=1.3.1
 ```
 
 ## Delete the ThreatMapper Agent
